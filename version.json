@@ -1,7 +1,7 @@
 {
-    "releaseNotes":  "https://github.com/abhich9/dsc-releases/releases/tag/v1.9.6",
-    "sha256":  "73878013b19e7d2b4af4c7a46ae256c5e2ef0d1ac3f01ecc7e287a0ec88863d8",
-    "publishedAt":  "2026-12-11T17:14:15.8919545+05:30",
-    "version":  "1.9.6",
-    "downloadUrl":  "https://github.com/abhich9/dsc-releases/releases/download/v1.9.6/DSC_Reliability_Manager_Setup_Lite.exe"
+    "releaseNotes":  "https://github.com/abhich9/dsc-releases/releases/tag/v1.9.7",
+    "sha256":  "b52215260a6220b1cc14ef14a93939a40452e34b92babcf0e72942692012565e",
+    "publishedAt":  "2026-12-11T17:19:22.7669065+05:30",
+    "version":  "1.9.7",
+    "downloadUrl":  "https://github.com/abhich9/dsc-releases/releases/download/v1.9.7/DSC_Reliability_Manager_Setup_Lite.exe"
 }
